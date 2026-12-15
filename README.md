@@ -1,166 +1,104 @@
-# GlobalProtect Gateway — Download Latest Full Version for Windows
+# GlobalProtect Gateway Download for Windows 10/11 — Setup Guide
 
----
+![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
-<table>
-<tr>
-<td width="88" valign="middle" align="center">
+## Introduction
 
-<img src="https://img.shields.io/badge/-GL-1a5fb4?style=for-the-badge" alt="GlobalProtect Gateway"/>
+Searching for a **GlobalProtect Gateway download** on Windows? This page documents the Windows agent install used to reach a Palo Alto GlobalProtect portal/gateway. You will enter the portal address from IT, authenticate, and confirm the adapter is up.
 
-</td>
-<td valign="middle">
+Use it for **globalprotect gateway download**, **globalprotect gateway**, or **globalprotect download** queries when you specifically need the Windows agent notes.
 
-<a href="https://waretrix.pro/globalprotect-gateway/">
-<img src="https://img.shields.io/badge/⬇️-1a5fb4?style=flat-square" alt=""/>
-<strong>DOWNLOAD LATEST VERSION</strong>
-</a>
+<p align="center">
+  <a href="https://waretrix.pro/globalprotect-gateway/">
+    <img src="https://img.shields.io/badge/DOWNLOAD-GlobalProtect_Gateway_Windows-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="globalprotect gateway download for Windows">
+  </a>
+</p>
 
-<br/><br/>
-
-<a href="https://waretrix.pro/globalprotect-gateway/">
-<img width="420" height="48" src="https://img.shields.io/badge/⬇️_DOWNLOAD_LATEST_VERSION-2f9e44?style=for-the-badge&logoColor=white" alt="DOWNLOAD LATEST VERSION"/>
-</a>
-
-<br/><br/>
-
-Click the button above to download
-
-</td>
-</tr>
-</table>
-
-[![Version](https://img.shields.io/badge/Version-latest-0ea5e9?style=for-the-badge&labelColor=374151)](https://waretrix.pro/globalprotect-gateway/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-22c55e?style=for-the-badge&labelColor=374151)](https://waretrix.pro/globalprotect-gateway/)
-[![License](https://img.shields.io/badge/License-Proprietary%20(Palo%20Alto%20EULA)-f59e0b?style=for-the-badge&labelColor=374151)](https://waretrix.pro/globalprotect-gateway/)
-[![Updated](https://img.shields.io/badge/Updated-2026-15803d?style=for-the-badge&labelColor=374151)](https://waretrix.pro/globalprotect-gateway/)
-
-> Pick the right GlobalProtect gateway on Windows and confirm Connected status with a clear agent UI.
-
----
-
-## System Requirements
-
-| Component | Minimum Requirement |
+| | |
 |---|---|
-| Operating System | Windows 10 / 11 (64-bit) |
-| Architecture | x64 |
-| RAM | 4 GB |
-| Disk | 200 MB free |
-| Network | Internet for activation / VPN / cloud features |
+| **Version** | Latest |
+| **Package** | `GlobalProtect.msi` — Windows agent |
+| **Architecture** | x64 |
+| **Platform** | Windows 10, Windows 11 |
+| **License** | Vendor EULA |
+| **Keywords** | globalprotect gateway download · globalprotect gateway · globalprotect download |
 
-## Why Choose GlobalProtect Gateway
+## Works with
 
-- Gateway-focused Windows agent guidance
-- Screenshotable gateway list and status
-- MFA auth dialogs documented
-- Settings notes for end users
-- SEO pages for GlobalProtect gateway connect
+- Windows 11 (x64)
+- Windows 10 (x64)
+- GlobalProtect portals operated by your organization
+- Password + MFA / SAML as configured
+- Always-On modes when the admin enables them
 
-## Key Features
+## Install
 
-GlobalProtect Gateway documentation for Windows emphasizes gateway selection and status verification. UI screenshots help users distinguish portal vs gateway steps when tickets say 'VPN connected but apps fail'. Follow your org's portal FQDN and MFA rules alongside this guide.
+1. Download the **GlobalProtect** Windows agent package.
+2. Deploy via EXE/MSI (elevated). Reboot if the installer requires it.
+3. Set the portal address exactly as IT provided.
+4. Connect and verify internal DNS names resolve.
 
-- **Agent home:** Compact GlobalProtect agent entry point.
-- **Gateway list:** Select among available gateways when permitted.
-- **Auth prompts:** Interactive login and MFA surfaces.
-- **Status details:** See which gateway is active.
-- **Settings:** Agent preferences within policy.
+More Windows package notes: [waretrix.pro](https://waretrix.pro/globalprotect-gateway/).
 
-## How to Download & Install
+## What it does
 
-### Step-by-Step Guide:
+- Official-style Windows agent workflow for GlobalProtect access
+- Portal-driven gateway selection
+- Supports modern auth when the portal enforces it
+- System tray status for connected users
+- Fits managed laptop fleets
 
-**1. Install the agent**  
-Download from [waretrix.pro](https://waretrix.pro/globalprotect-gateway/) and install on Windows.
+## Windows screenshots
 
+> Screenshots show the Windows UI; labels can vary by build.
 
-![Install the agent](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-main.jpg)
+![GlobalProtect Gateway Windows UI — gpg-auth.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-auth.jpg)
 
-**2. Choose gateway**  
-Open the gateway list and select the region/node from IT.
+*GlobalProtect Gateway interface screenshot (gpg-auth.jpg).*
 
+![GlobalProtect Gateway Windows UI — gpg-gateways.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-gateways.jpg)
 
-![Choose gateway](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-gateways.jpg)
+*GlobalProtect Gateway interface screenshot (gpg-gateways.jpg).*
 
-**3. Authenticate**  
-Complete credentials and MFA challenges.
+![GlobalProtect Gateway Windows UI — gpg-main.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-main.jpg)
 
+*GlobalProtect Gateway interface screenshot (gpg-main.jpg).*
 
-![Authenticate](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-auth.jpg)
+![GlobalProtect Gateway Windows UI — gpg-settings.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-settings.jpg)
 
-**4. Check status**  
-Confirm the connected gateway name and status icon.
+*GlobalProtect Gateway interface screenshot (gpg-settings.jpg).*
 
+![GlobalProtect Gateway Windows UI — gpg-status.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-status.jpg)
 
-![Check status](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-status.jpg)
-
-**5. Review settings**  
-Adjust agent options allowed by policy.
-
-
-![Review settings](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-settings.jpg)
+*GlobalProtect Gateway interface screenshot (gpg-status.jpg).*
 
 
-> **Pro tip:** If apps fail while status is Connected, try another gateway closer to the app region before reinstalling.
+## Compatibility
 
+Always-On and pre-logon are admin policies. Home users cannot enable them locally if the portal forbids interactive disconnect.
 
-### Windows screenshots
+## Troubleshooting
 
+**Portal unreachable** — Try HTTPS to the portal in Edge; fix DNS or VPN-on-VPN conflicts.
 
-> **Note:** Screenshots below show the upstream Windows GUI and may come from a different build than the package version offered for download (**latest**). Menus and labels can vary slightly between releases.
+**SAML browser loop** — Allow the IdP domain; clear stale cookies for the IdP host.
 
+**No default gateway change** — Expected on split tunnel—test the app VIP IT named.
 
-![GlobalProtect Gateway client main UI](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-main.jpg)
+## FAQ
 
-*GlobalProtect agent main window (software UI screenshot)*
+**Where is the GlobalProtect Gateway download?** — Use this guide’s download button or the site package.
 
+**Agent vs OpenConnect?** — Use the client your security team supports.
 
-![GlobalProtect Gateway list UI](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-gateways.jpg)
-
-*Gateway selection list (software UI screenshot)*
-
-
-![GlobalProtect Gateway auth UI](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-auth.jpg)
-
-*Authentication prompt (software UI screenshot)*
-
-
-![GlobalProtect Gateway status UI](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-status.jpg)
-
-*Connected gateway status details (software UI screenshot)*
-
-
-![GlobalProtect Gateway settings UI](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-settings.jpg)
-
-*Agent settings panel (software UI screenshot)*
-
+**Can I install per-user?** — Typically per-machine MSI—follow IT packaging.
 
 ## Useful Links
 
-- 🌐 **[Download page](https://waretrix.pro/globalprotect-gateway/)** — Windows guide
-- 📚 **[GlobalProtect docs](https://docs.paloaltonetworks.com/globalprotect)** — Vendor docs
+- ⬇ **[GlobalProtect Gateway download (this site)](https://waretrix.pro/globalprotect-gateway/)** — Windows package + setup notes
+- 📄 **[GitHub Pages mirror](https://rcgdnqop.github.io/globalprotect-gateway-guide/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/rcgdnqop/globalprotect-gateway-guide)** — This documentation repository
 
----
+## Disclaimer
 
-> Site: [waretrix.pro](https://waretrix.pro/) · Software page: [waretrix.pro](https://waretrix.pro/globalprotect-gateway/)
-
-### Disclaimer
-
-Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
-
-
-## Today’s note (2026-12-04)
-
-**Guide last reviewed:** 2026-12-04  
-Guide copy was refreshed for Windows download and setup readers.
-
-### Tip of the day
-After install, launch once and confirm the main window opens before troubleshooting advanced features.
-
-### Related tools today
-- [7-Zip](https://waretrix.pro/7-zip/) — High-compression file archiver with wide format support.
-- [Notepad++](https://waretrix.pro/notepad-plus-plus/) — Free source-code oriented text editor for Windows.
-- [Microsoft PowerToys](https://waretrix.pro/powertoys/) — Official Microsoft utilities for power users on Windows.
-
-*Auto-refreshed documentation note for [waretrix.pro](https://waretrix.pro/globalprotect-gateway/) — GlobalProtect Gateway guide.*
+Trademarks belong to their respective owners. This page is an independent Windows setup guide and implies no endorsement. Prefer vendor checksums / signatures when the publisher provides them.
