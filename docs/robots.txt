@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rcgdnqop.github.io/globalprotect-gateway-guide/sitemap.xml
+Sitemap: https://rcgdnqop.github.io/globalprotect-gateway-download/sitemap.xml
