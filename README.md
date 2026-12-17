@@ -1,4 +1,4 @@
-# GlobalProtect Gateway Download for Windows 10/11 — Setup Guide
+# GlobalProtect Gateway Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,23 +52,23 @@ More Windows package notes: [waretrix.pro](https://waretrix.pro/globalprotect-ga
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![GlobalProtect Gateway Windows UI — gpg-auth.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-auth.jpg)
+![GlobalProtect Gateway Windows UI — gpg-auth.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-download/main/docs/images/gpg-auth.jpg)
 
 *GlobalProtect Gateway interface screenshot (gpg-auth.jpg).*
 
-![GlobalProtect Gateway Windows UI — gpg-gateways.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-gateways.jpg)
+![GlobalProtect Gateway Windows UI — gpg-gateways.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-download/main/docs/images/gpg-gateways.jpg)
 
 *GlobalProtect Gateway interface screenshot (gpg-gateways.jpg).*
 
-![GlobalProtect Gateway Windows UI — gpg-main.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-main.jpg)
+![GlobalProtect Gateway Windows UI — gpg-main.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-download/main/docs/images/gpg-main.jpg)
 
 *GlobalProtect Gateway interface screenshot (gpg-main.jpg).*
 
-![GlobalProtect Gateway Windows UI — gpg-settings.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-settings.jpg)
+![GlobalProtect Gateway Windows UI — gpg-settings.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-download/main/docs/images/gpg-settings.jpg)
 
 *GlobalProtect Gateway interface screenshot (gpg-settings.jpg).*
 
-![GlobalProtect Gateway Windows UI — gpg-status.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-guide/main/docs/images/gpg-status.jpg)
+![GlobalProtect Gateway Windows UI — gpg-status.jpg](https://raw.githubusercontent.com/rcgdnqop/globalprotect-gateway-download/main/docs/images/gpg-status.jpg)
 
 *GlobalProtect Gateway interface screenshot (gpg-status.jpg).*
 
@@ -96,8 +96,8 @@ Always-On and pre-logon are admin policies. Home users cannot enable them locall
 ## Useful Links
 
 - ⬇ **[GlobalProtect Gateway download (this site)](https://waretrix.pro/globalprotect-gateway/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://rcgdnqop.github.io/globalprotect-gateway-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/rcgdnqop/globalprotect-gateway-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://rcgdnqop.github.io/globalprotect-gateway-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/rcgdnqop/globalprotect-gateway-download)** — This documentation repository
 
 ## Disclaimer
 
